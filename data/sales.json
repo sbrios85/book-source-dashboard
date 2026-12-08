@@ -1,21 +1,7 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-08",
   "note": "Live feed. Built by scraper/build_data.py from fixed schedules + CivicPlus iCal + Craigslist RSS + EstateSales.net.",
   "events": [
-    {
-      "id": "civic-city-of-victoria-bookish-society-book-club-2026-12-01",
-      "source": "City of Victoria",
-      "kind": "library_sale",
-      "title": "Bookish Society Book Club",
-      "org": "City of Victoria",
-      "venue": "<p>Vida Cafe and Market</p> - 105 Spring Green Blvd  Victoria TX 77901",
-      "address": "<p>Vida Cafe and Market</p> - 105 Spring Green Blvd  Victoria TX 77901",
-      "city": "Victoria",
-      "date_start": "2026-12-01",
-      "date_note": "",
-      "url": "/common/modules/iCalendar/iCalendar.aspx?feed=calendar&catID=23",
-      "details": "We are an author focused book club that reads by mood- sometimes inspired by the season and sometimes by well-known favorites. We love a little romance, whether it's the main plot or a sweet subplot! https://www.victoriatx.gov/calendar.aspx?EID=4043"
-    },
     {
       "id": "civic-city-of-victoria-heathy-south-texas-dinner-tonight-holiday-book-tasting-2026-12-09",
       "source": "City of Victoria",
@@ -2025,6 +2011,34 @@
       "date_start": "",
       "date_note": "see listing",
       "url": "https://www.estatesales.net/TX/Victoria/77901/5149776",
+      "details": "Estate sale \u2014 check listing for book/library mentions."
+    },
+    {
+      "id": "es-489-regionally-featured-annaville-s-corpus-chris",
+      "source": "EstateSales.net",
+      "kind": "estate_sale",
+      "title": "489 Regionally Featured Annaville's (Corpus Christi) Ultimate Treasure Hunt- Antiques, Collectibles & So Much More! Listed by South Texas Estate Sales Last modified 3 hours ago. 489 Pictures.  93 Pictures Added in Last 24 Hours. Corpus Christi,\u00a0TX\u00a078410 19 miles away Dec 10, 11, 12 9am to 3pm (Thu) 19 miles away",
+      "org": "",
+      "venue": "",
+      "address": "",
+      "city": "",
+      "date_start": "",
+      "date_note": "see listing",
+      "url": "https://www.estatesales.net/TX/Corpus-Christi/78410/5170533",
+      "details": "Estate sale \u2014 check listing for book/library mentions."
+    },
+    {
+      "id": "es-180-quilts-corning-ware-cast-iron-elvis-listed-b",
+      "source": "EstateSales.net",
+      "kind": "estate_sale",
+      "title": "180 QUILTS, CORNING WARE, CAST IRON & ELVIS! Listed by Crossroads Estate Sales Last modified 1 day ago. 180 Pictures. Edna,\u00a0TX\u00a077957 96 miles away Dec 11, 12 9am to 4pm (Fri) 96 miles away",
+      "org": "",
+      "venue": "",
+      "address": "",
+      "city": "",
+      "date_start": "",
+      "date_note": "see listing",
+      "url": "https://www.estatesales.net/TX/Edna/77957/5181198",
       "details": "Estate sale \u2014 check listing for book/library mentions."
     },
     {
