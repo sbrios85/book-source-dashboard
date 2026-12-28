@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-28",
   "note": "Live feed. Built by scraper/build_data.py from fixed schedules + CivicPlus iCal + Craigslist RSS + EstateSales.net.",
   "events": [
     {
@@ -2165,6 +2165,20 @@
       "date_start": "",
       "date_note": "see listing",
       "url": "https://www.estatesales.net/TX/Victoria/77904/5191569",
+      "details": "Estate sale \u2014 check listing for book/library mentions."
+    },
+    {
+      "id": "es-183-regionally-featured-ringing-out-the-old-ring",
+      "source": "EstateSales.net",
+      "kind": "estate_sale",
+      "title": "183 Regionally Featured Ringing out the old, Ringing in the New Year Listed by Crossroads Estate Sales Last modified 2 hours ago. 183 Pictures.  6 Pictures Added in Last 24 Hours. Victoria,\u00a0TX\u00a077904 90 miles away Dec 31, Jan 1, 2 7am to 2pm (Thu) 90 miles away",
+      "org": "",
+      "venue": "",
+      "address": "",
+      "city": "",
+      "date_start": "",
+      "date_note": "see listing",
+      "url": "https://www.estatesales.net/TX/Victoria/77904/5198859",
       "details": "Estate sale \u2014 check listing for book/library mentions."
     },
     {
